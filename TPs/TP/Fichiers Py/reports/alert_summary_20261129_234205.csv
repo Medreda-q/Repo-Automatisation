@@ -1,0 +1,4 @@
+src_ip,period,count,max_severity,hosts,rules,reputation,score,ip_type
+203.0.113.42,2026-11-22T14:00:00+00:00,8,10,srv-db-prod-03;srv-web-01,5503;5710;5712,suspicious,60,private
+198.51.100.7,2026-11-22T14:00:00+00:00,4,5,srv-vpn-gw,5501;5710,low,20,private
+203.0.113.99,2026-11-22T15:00:00+00:00,2,5,srv-db-prod-03,5710,low,20,private

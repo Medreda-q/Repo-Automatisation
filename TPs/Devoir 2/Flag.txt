@@ -1,0 +1,4 @@
+Flag: Wazuh{4ut0m4t3d_3nr1chm3nt_m4st3r
+Base64: V2F6dWh7NHV0MG00dDNkXzNucjFjaG0zbnRfbTRzdDNy
+Fragments: V2F6dWh7NHV + 0MG00dDNkXz + NucjFjaG0zb + nRfbTRzdDNy
+Chain: ATTACK-ALPHA (185.220.101.87 -> web-prod-01 -> 198.51.100.44 -> db-prod-02)

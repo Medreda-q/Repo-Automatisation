@@ -1,0 +1,2418 @@
+[
+  {
+    "src_ip": "185.220.101.87",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 31,
+    "max_severity": 10,
+    "hosts": [
+      "fw-edge-05",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710",
+      "5712",
+      "5715",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "deploy",
+      "guest",
+      "oracle",
+      "root",
+      "test",
+      "ubuntu"
+    ],
+    "reputation": "high_risk",
+    "score": 90,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "103.27.202.11",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 14,
+    "max_severity": 10,
+    "hosts": [
+      "dev-08",
+      "fw-edge-05",
+      "mail-06",
+      "proxy-10",
+      "web-prod-01",
+      "win-ws-04"
+    ],
+    "rules": [
+      "31104",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "ubuntu",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "103.27.202.11",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 13,
+    "max_severity": 7,
+    "hosts": [
+      "backup-09",
+      "ci-cd-11",
+      "db-prod-02",
+      "mon-12",
+      "proxy-10",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "31105",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "91.200.12.87",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 12,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "db-prod-02",
+      "mon-12",
+      "proxy-10",
+      "web-prod-01",
+      "win-ws-04"
+    ],
+    "rules": [
+      "31101",
+      "31105",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "103.27.202.11",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 12,
+    "max_severity": 7,
+    "hosts": [
+      "app-prod-03",
+      "fw-edge-05",
+      "mail-06",
+      "mon-12",
+      "web-prod-01",
+      "win-ws-04"
+    ],
+    "rules": [
+      "31101",
+      "31105",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "ftp",
+      "ubuntu",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "5.188.86.45",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 9,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "db-prod-02",
+      "fw-edge-05",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "oracle",
+      "test"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "37.49.230.11",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 9,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "ci-cd-11",
+      "db-prod-02",
+      "fw-edge-05",
+      "proxy-10"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "ftp",
+      "oracle",
+      "root",
+      "test"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "91.200.12.87",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 9,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "ci-cd-11",
+      "db-prod-02",
+      "fw-edge-05",
+      "mail-06",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31105",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "oracle",
+      "test",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "103.27.202.11",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 9,
+    "max_severity": 7,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01",
+      "win-dc-07",
+      "win-ws-04"
+    ],
+    "rules": [
+      "31103",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 9,
+    "max_severity": 7,
+    "hosts": [
+      "backup-09",
+      "ci-cd-11",
+      "fw-edge-05",
+      "mail-06",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "oracle",
+      "root",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.44",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 8,
+    "max_severity": 12,
+    "hosts": [
+      "db-prod-02",
+      "dev-08",
+      "fw-edge-05",
+      "mail-06",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "100210",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "guest",
+      "root",
+      "user"
+    ],
+    "reputation": "high_risk",
+    "score": 90,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 8,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "backup-09",
+      "ci-cd-11",
+      "db-prod-02",
+      "fw-edge-05",
+      "mon-12",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "root",
+      "test",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "backup-09",
+      "mail-06",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "Administrator",
+      "admin",
+      "root",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "91.200.12.87",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 10,
+    "hosts": [
+      "ci-cd-11",
+      "mail-06",
+      "mon-12",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31104",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.14",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "oracle"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "91.200.12.87",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "mail-06",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31103",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "root",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "167.99.45.12",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "backup-09",
+      "mon-12",
+      "proxy-10",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "guest",
+      "oracle",
+      "test"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "13.107.42.14",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "oracle",
+      "root",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "37.49.230.11",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 7,
+    "hosts": [
+      "ci-cd-11",
+      "db-prod-02",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31104",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "root",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.45",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 7,
+    "max_severity": 3,
+    "hosts": [
+      "ci-cd-11",
+      "db-prod-02",
+      "dev-08",
+      "fw-edge-05",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.155.205.233",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "ci-cd-11",
+      "db-prod-02",
+      "fw-edge-05",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31104",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "ubuntu",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "37.49.230.11",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "dev-08",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "guest",
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "5.188.86.45",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 10,
+    "hosts": [
+      "db-prod-02",
+      "fw-edge-05",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "31105",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "oracle"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "89.248.165.23",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 7,
+    "hosts": [
+      "fw-edge-05",
+      "web-prod-01",
+      "win-ws-04"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "31104",
+      "31105",
+      "4100",
+      "60104"
+    ],
+    "users": [
+      "admin"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.44",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 7,
+    "hosts": [
+      "app-prod-03",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "31105",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.87",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 7,
+    "hosts": [
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "31105",
+      "4100",
+      "60104"
+    ],
+    "users": [
+      "admin"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "142.250.185.78",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 5,
+    "hosts": [
+      "ci-cd-11",
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "admin",
+      "mmartin",
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.50",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 3,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "monitor",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.1.5",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 6,
+    "max_severity": 3,
+    "hosts": [
+      "ci-cd-11",
+      "fw-edge-05",
+      "mail-06",
+      "mon-12"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "monitor",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "8.8.8.8",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "ci-cd-11",
+      "proxy-10"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "oracle",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "89.248.165.23",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 10,
+    "hosts": [
+      "db-prod-02",
+      "dev-08",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "oracle",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "142.250.185.78",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "db-prod-02",
+      "fw-edge-05",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "oracle",
+      "root",
+      "ubuntu",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "13.107.42.14",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 7,
+    "hosts": [
+      "dev-08",
+      "fw-edge-05",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "mmartin",
+      "oracle",
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "89.248.165.23",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 7,
+    "hosts": [
+      "app-prod-03",
+      "db-prod-02",
+      "mon-12",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "5710"
+    ],
+    "users": [
+      "test",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.155.205.233",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 7,
+    "hosts": [
+      "proxy-10",
+      "web-prod-01",
+      "win-dc-07",
+      "win-ws-04"
+    ],
+    "rules": [
+      "31104",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "admin",
+      "guest",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "104.16.132.229",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 5,
+    "hosts": [
+      "app-prod-03",
+      "dev-08",
+      "mon-12",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "jdupont",
+      "oracle",
+      "test"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.8",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 5,
+    "hosts": [
+      "ci-cd-11",
+      "proxy-10",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "Administrator",
+      "deploy",
+      "monitor"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.33.32.156",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 5,
+    "hosts": [
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.8",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 5,
+    "max_severity": 3,
+    "hosts": [
+      "app-prod-03",
+      "backup-09",
+      "ci-cd-11",
+      "proxy-10"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "142.250.185.78",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "test",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "8.8.8.8",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "ci-cd-11",
+      "db-prod-02",
+      "fw-edge-05"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "oracle",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "167.99.45.12",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "37.49.230.11",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "ci-cd-11",
+      "fw-edge-05",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31105",
+      "5710"
+    ],
+    "users": [
+      "ftp",
+      "root",
+      "test"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "1.1.1.1",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "dev-08",
+      "mail-06",
+      "proxy-10"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "ftp",
+      "helpdesk",
+      "oracle"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "193.32.162.151",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "db-prod-02",
+      "fw-edge-05",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "root",
+      "test"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "8.8.8.8",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "fw-edge-05",
+      "mon-12"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "users": [
+      "test",
+      "ubuntu",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "167.99.45.12",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "mon-12",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31103",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.155.205.233",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "backup-09",
+      "mon-12",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "oracle"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "1.1.1.1",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "fw-edge-05",
+      "proxy-10"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "root",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "8.8.8.8",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 10,
+    "hosts": [
+      "db-prod-02",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "142.250.185.78",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 7,
+    "hosts": [
+      "dev-08",
+      "fw-edge-05",
+      "mon-12",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "admin",
+      "root",
+      "test"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "104.16.132.229",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 7,
+    "hosts": [
+      "app-prod-03",
+      "fw-edge-05",
+      "proxy-10",
+      "win-dc-07"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "SYSTEM",
+      "test",
+      "user"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "193.32.162.151",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 7,
+    "hosts": [
+      "fw-edge-05",
+      "mon-12",
+      "web-prod-01",
+      "win-ws-04"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "guest",
+      "ubuntu"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.14",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 7,
+    "hosts": [
+      "fw-edge-05",
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "31105",
+      "4100",
+      "60104"
+    ],
+    "users": [
+      "guest"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "89.248.165.23",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 5,
+    "hosts": [
+      "mon-12",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "test"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.8",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 5,
+    "hosts": [
+      "app-prod-03",
+      "mail-06",
+      "win-dc-07",
+      "win-ws-04"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "helpdesk",
+      "svc_backup",
+      "ubuntu"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "193.32.162.151",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 4,
+    "max_severity": 4,
+    "hosts": [
+      "fw-edge-05",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "52.94.236.22",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp",
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "52.94.236.22",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "db-prod-02",
+      "proxy-10",
+      "win-dc-07"
+    ],
+    "rules": [
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "SYSTEM",
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.44",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31103",
+      "5710"
+    ],
+    "users": [
+      "test",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "5.188.86.45",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "fw-edge-05"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "users": [
+      "oracle",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "104.16.132.229",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "52.94.236.22",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "mon-12",
+      "proxy-10",
+      "win-ws-04"
+    ],
+    "rules": [
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "mmartin",
+      "oracle",
+      "ubuntu"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "104.16.132.229",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "app-prod-03",
+      "dev-08",
+      "fw-edge-05"
+    ],
+    "rules": [
+      "4100",
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "SYSTEM",
+      "oracle"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.44",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 10,
+    "hosts": [
+      "mail-06",
+      "web-prod-01",
+      "win-ws-04"
+    ],
+    "rules": [
+      "31103",
+      "5710",
+      "60104"
+    ],
+    "users": [
+      "guest",
+      "user"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "1.1.1.1",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 7,
+    "hosts": [
+      "ci-cd-11",
+      "db-prod-02",
+      "win-dc-07"
+    ],
+    "rules": [
+      "5710",
+      "60106"
+    ],
+    "users": [
+      "ftp",
+      "mmartin",
+      "user"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "167.99.45.12",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 7,
+    "hosts": [
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31104",
+      "5710"
+    ],
+    "users": [
+      "test"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "52.94.236.22",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 7,
+    "hosts": [
+      "mon-12",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin",
+      "ftp"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.2.20",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 5,
+    "hosts": [
+      "backup-09",
+      "db-prod-02",
+      "dev-08"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "deploy",
+      "mmartin"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.1.5",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 5,
+    "hosts": [
+      "app-prod-03",
+      "backup-09",
+      "win-ws-04"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "deploy",
+      "mmartin",
+      "monitor"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.14",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 4,
+    "hosts": [
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "193.32.162.151",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 3,
+    "hosts": [
+      "fw-edge-05",
+      "proxy-10",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.1.100",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 3,
+    "hosts": [
+      "ci-cd-11",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "ubuntu"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.45",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 3,
+    "hosts": [
+      "backup-09",
+      "ci-cd-11",
+      "fw-edge-05"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.2.20",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 3,
+    "hosts": [
+      "app-prod-03",
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "monitor"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.3.10",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 3,
+    "hosts": [
+      "db-prod-02",
+      "proxy-10"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "monitor",
+      "ubuntu"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.45",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 3,
+    "hosts": [
+      "app-prod-03",
+      "win-dc-07",
+      "win-ws-04"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.50",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 3,
+    "max_severity": 3,
+    "hosts": [
+      "app-prod-03",
+      "ci-cd-11",
+      "proxy-10"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "monitor",
+      "ubuntu"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.1.15",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 12,
+    "hosts": [
+      "db-prod-02",
+      "fw-edge-05"
+    ],
+    "rules": [
+      "100230",
+      "100240"
+    ],
+    "users": [
+      "postgres"
+    ],
+    "reputation": "high_risk",
+    "score": 90,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "5.188.86.45",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 10,
+    "hosts": [
+      "mail-06"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "users": [
+      "root"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.87",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 7,
+    "hosts": [
+      "web-prod-01",
+      "win-dc-07"
+    ],
+    "rules": [
+      "31105",
+      "60104"
+    ],
+    "users": [
+      "guest"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "45.155.205.233",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 7,
+    "hosts": [
+      "mail-06",
+      "web-prod-01"
+    ],
+    "rules": [
+      "31103",
+      "5710"
+    ],
+    "users": [
+      "root"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "1.1.1.1",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 7,
+    "hosts": [
+      "db-prod-02",
+      "proxy-10"
+    ],
+    "rules": [
+      "4100",
+      "5710"
+    ],
+    "users": [
+      "admin"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.99",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 6,
+    "hosts": [
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101",
+      "31105"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.87",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 6,
+    "hosts": [
+      "web-prod-01"
+    ],
+    "rules": [
+      "31103",
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.3.10",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 5,
+    "hosts": [
+      "app-prod-03",
+      "dev-08"
+    ],
+    "rules": [
+      "5715",
+      "60106"
+    ],
+    "users": [
+      "monitor",
+      "svc_backup"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "13.107.42.14",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 3,
+    "hosts": [
+      "fw-edge-05",
+      "web-prod-01"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.3.10",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 3,
+    "hosts": [
+      "ci-cd-11",
+      "mail-06"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "13.107.42.14",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 3,
+    "hosts": [
+      "fw-edge-05"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.1.100",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 3,
+    "hosts": [
+      "app-prod-03",
+      "mail-06"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy",
+      "ubuntu"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "185.220.101.45",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 3,
+    "hosts": [
+      "dev-08",
+      "fw-edge-05"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.2.20",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 2,
+    "max_severity": 3,
+    "hosts": [
+      "mon-12",
+      "proxy-10"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.99",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 6,
+    "hosts": [
+      "web-prod-01"
+    ],
+    "rules": [
+      "31105"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.99",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 6,
+    "hosts": [
+      "web-prod-01"
+    ],
+    "rules": [
+      "31105"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.2.20",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "win-ws-04"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "admin"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.50",
+    "period": "2026-11-21T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "win-ws-04"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "sbernard"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.50",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 5,
+    "hosts": [
+      "dev-08"
+    ],
+    "rules": [
+      "60106"
+    ],
+    "users": [
+      "SYSTEM"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.99",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 4,
+    "hosts": [
+      "web-prod-01"
+    ],
+    "rules": [
+      "31101"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.1.5",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 3,
+    "hosts": [
+      "backup-09"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "monitor"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "194.26.29.14",
+    "period": "2026-11-20T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 3,
+    "hosts": [
+      "fw-edge-05"
+    ],
+    "rules": [
+      "4100"
+    ],
+    "users": [],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "public",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.0.8",
+    "period": "2026-11-22T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 3,
+    "hosts": [
+      "proxy-10"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "deploy"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.3.10",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 3,
+    "hosts": [
+      "ci-cd-11"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "ubuntu"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "10.10.1.100",
+    "period": "2026-11-23T00:00:00+00:00",
+    "count": 1,
+    "max_severity": 3,
+    "hosts": [
+      "mail-06"
+    ],
+    "rules": [
+      "5715"
+    ],
+    "users": [
+      "monitor"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  }
+]

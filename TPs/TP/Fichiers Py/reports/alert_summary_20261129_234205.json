@@ -1,0 +1,54 @@
+[
+  {
+    "src_ip": "203.0.113.42",
+    "period": "2026-11-22T14:00:00+00:00",
+    "count": 8,
+    "max_severity": 10,
+    "hosts": [
+      "srv-db-prod-03",
+      "srv-web-01"
+    ],
+    "rules": [
+      "5503",
+      "5710",
+      "5712"
+    ],
+    "reputation": "suspicious",
+    "score": 60,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "198.51.100.7",
+    "period": "2026-11-22T14:00:00+00:00",
+    "count": 4,
+    "max_severity": 5,
+    "hosts": [
+      "srv-vpn-gw"
+    ],
+    "rules": [
+      "5501",
+      "5710"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  },
+  {
+    "src_ip": "203.0.113.99",
+    "period": "2026-11-22T15:00:00+00:00",
+    "count": 2,
+    "max_severity": 5,
+    "hosts": [
+      "srv-db-prod-03"
+    ],
+    "rules": [
+      "5710"
+    ],
+    "reputation": "low",
+    "score": 20,
+    "ip_type": "private",
+    "enriched": true
+  }
+]
